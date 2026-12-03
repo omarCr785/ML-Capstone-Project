@@ -1,7 +1,0 @@
-dataset,task,model,main_result
-CKD,Regression,Linear Regression,"RMSE=1.677 g/dl, R2=0.747"
-CKD,Classification,Decision Tree,"accuracy=0.975, precision=0.98, recall=0.98"
-CKD,Clustering,K-Means (K=3),silhouette=0.208
-ILPD,Regression,Linear Regression,"RMSE=0.42 g/dl, R2=0.724"
-ILPD,Classification,Logistic Regression,"accuracy=0.752, precision=0.76, recall=0.952"
-ILPD,Clustering,K-Means (K=2),silhouette=0.485

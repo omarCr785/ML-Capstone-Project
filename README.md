@@ -5,7 +5,7 @@
 This project runs the full machine learning pipeline on two UCI datasets, **Chronic Kidney Disease (CKD)** as the main dataset and **Indian Liver Patient (ILPD)** as a second one: data loading, EDA, preprocessing, three models of three different types, evaluation, and a written report.
 
 * **Final report:** [project_report.pdf](project_report.pdf)
-* **Google Colab notebook (Runtime > Run all):** https://colab.research.google.com/github/YOUR-USERNAME/ML-Capstone-Project/blob/main/notebooks/ML_Project_Notebook.ipynb
+* **Google Colab notebook (Runtime > Run all):** https://colab.research.google.com/github/omarCr785/ML-Capstone-Project/blob/main/notebooks/ML_Project_Notebook.ipynb
 
 ## Datasets
 
@@ -87,12 +87,12 @@ ML-Capstone-Project/
 
 ## How to run
 
-**In Colab:** open the Colab link above. In the first code cell set `GITHUB_USER` to the GitHub username that owns this repository, then choose `Runtime > Run all`.
+**In Colab:** open the Colab link above and choose `Runtime > Run all` (the data is downloaded from this repository automatically).
 
 **Locally:**
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/ML-Capstone-Project.git
+git clone https://github.com/omarCr785/ML-Capstone-Project.git
 cd ML-Capstone-Project
 python -m venv venv
 source venv/bin/activate        # Windows: venv\Scripts\activate
