@@ -1,3 +1,0 @@
-dataset,target,MSE,RMSE,R2,baseline_RMSE
-CKD,hemo,2.813,1.677,0.747,3.424
-ILPD,albumin,0.176,0.42,0.724,0.805
